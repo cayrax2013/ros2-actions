@@ -1,0 +1,8 @@
+# Goal
+int32 number
+---
+# Result
+string type_number
+---
+# Feedback
+int32 number_now
